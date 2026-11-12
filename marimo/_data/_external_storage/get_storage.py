@@ -3,7 +3,6 @@ from __future__ import annotations
 
 from typing import Any
 
-from marimo._data._external_storage.huggingface import HuggingfaceApi
 from marimo._data._external_storage.models import (
     StorageBackend,
     StorageNamespace,
@@ -13,7 +12,6 @@ from marimo._types.ids import VariableName
 
 STORAGE_BACKENDS: list[type[StorageBackend[Any]]] = [
     Obstore,
-    HuggingfaceApi,
     FsspecFilesystem,
 ]
 

@@ -4,9 +4,6 @@ from marimo._data.data_source_discovery.plugins.databricks import (
     DATABRICKS_PLUGIN,
 )
 from marimo._data.data_source_discovery.plugins.duckdb import DUCKDB_PLUGIN
-from marimo._data.data_source_discovery.plugins.huggingface import (
-    HUGGINGFACE_PLUGIN,
-)
 from marimo._data.data_source_discovery.plugins.mysql import MYSQL_PLUGIN
 from marimo._data.data_source_discovery.plugins.postgres import POSTGRES_PLUGIN
 from marimo._data.data_source_discovery.plugins.pyiceberg import (
@@ -24,7 +21,6 @@ DEFAULT_DISCOVERY_PLUGINS: tuple[DiscoveryPlugin, ...] = (
     DATABRICKS_PLUGIN,
     PYSPARK_PLUGIN,
     PYICEBERG_PLUGIN,
-    HUGGINGFACE_PLUGIN,
     DUCKDB_PLUGIN,
 )
 
