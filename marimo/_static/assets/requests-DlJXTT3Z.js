@@ -1,0 +1,1 @@
+import{Hn as e,wt as t,zn as n}from"./fullscreen-DfUEiiDU.js";import{o as r}from"./dist-DKEDuDJU.js";var i=e(null);function a(){let e=n(i);return r(e,`useRequestClient() requires setting requestClientAtom.`),e}function o(){let e=t.get(i);return r(e,`getRequestClient() requires requestClientAtom to be set.`),e}export{i as n,a as r,o as t};
